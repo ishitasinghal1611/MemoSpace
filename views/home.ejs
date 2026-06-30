@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MemoSpace</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="top">
+                <div class="logo">
+                    <i class="ri-quill-pen-ai-line"></i>
+                    <h2>MemoSpace</h2>
+                </div>
+                <p class="menu-title">MENU</p>
+                <nav>
+                    <ul>
+                        <li class="active">
+                            <i class="ri-home-5-line"></i>
+                            <span>Home</span>
+                        </li>
+                        <li>
+                            <i class="ri-sticky-note-line"></i>
+                            <span>All Notes</span>
+                        </li>
+                        <li>
+                            <i class="ri-pushpin-line"></i>
+                            <span>Pinned</span>
+                        </li>
+                        <li>
+                            <i class="ri-heart-3-line"></i>
+                            <span>Favorites</span>
+                        </li>
+                        <li>
+                            <i class="ri-delete-bin-6-line"></i>
+                            <span>Trash</span>
+                        </li>
+                    </ul>
+                </nav>
+                <p class="menu-title">CATEGORIES</p>
+                <ul class="categories">
+                    <li>💼 Work</li>
+                    <li>📚 Study</li>
+                    <li>🏠 Personal</li>
+                    <li>💡 Ideas</li>
+                </ul>
+            </div>
+            <div class="bottom">
+                <button class="theme-btn">
+                    <i class="ri-moon-clear-line"></i>
+                    Dark Mode
+                </button>
+            </div>
+        </aside>
+        <main class="main-content">
+            <!-- Navbar -->
+            <header class="navbar">
+                <div>
+                    <h1>Welcome Back 👋</h1>
+                    <p>Capture every thought beautifully.</p>
+                </div>
+                <button class="new-note">
+                    <i class="ri-add-line"></i>
+                    New Note
+                </button>
+            </header>
+            <!-- Search & Filter -->
+            <section class="tools">
+                <div class="search-box">
+                    <i class="ri-search-line"></i>
+                    <input type="text" placeholder="Search your notes...">
+                </div>
+                <div class="filter">
+                    <i class="ri-calendar-line"></i>
+                    <input type="date">
+                    <span>to</span>
+                    <input type="date">
+                </div>
+            </section>
+            <!-- Notes -->
+            <section class="notes">
+                <div class="card">
+                    <h3>Shopping List</h3>
+                    <p>
+                        Buy Milk
+                        Buy Bread
+                        Buy Eggs
+                    </p>
+                    <div class="bottom-card">
+                        <small>24 June</small>
+                        <button>
+                            <i class="ri-eye-line"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>JavaScript Notes</h3>
+                    <p>
+                        Learn Closures and Promises...
+                    </p>
+                    <div class="bottom-card">
+                        <small>26 June</small>
+                        <button>
+                            <i class="ri-eye-line"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Ideas</h3>
+                    <p>
+                        Startup idea for MemoSpace...
+                    </p>
+                    <div class="bottom-card">
+                        <small>25 June</small>
+                        <button>
+                            <i class="ri-eye-line"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Workout Plan</h3>
+                    <p>
+                        Monday
+                        Chest
+                        Tuesday
+                        Back
+                    </p>
+                    <div class="bottom-card">
+                        <small>23 June</small>
+                        <button>
+                            <i class="ri-eye-line"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
